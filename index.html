@@ -12,7 +12,24 @@
       justify-content: center;
     }
   </style>
+
+  <!-- Dentro de <head> -->
+  <link rel="manifest" href="./public/manifest.webmanifest" />
+  <meta name="theme-color" content="#5b0062" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
 </head>
+
+<!-- Antes de </body> -->
+<script>
+  if ("serviceWorker" in navigator) {
+    window.addEventListener("load", () => {
+      navigator.serviceWorker.register("./public/sw.js").catch((err) => {
+        console.error("Error registrando Service Worker:", err);
+      });
+    });
+  }
+</script>
 
 <body>
   <div id="juego"></div>
