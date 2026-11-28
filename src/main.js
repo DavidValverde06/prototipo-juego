@@ -1,6 +1,6 @@
 import Phaser from "phaser";
 
-const SPEED_PLAYER = 2;
+const SPEED_PLAYER = 10;
 
 class Escena extends Phaser.Scene {
 
