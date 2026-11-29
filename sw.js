@@ -1,4 +1,4 @@
-const CACHE_NAME = "phaser-juego-v1";
+const CACHE_NAME = "phaser-juego-v2";
 const ASSETS = [
   "./",
   "./index.html",
